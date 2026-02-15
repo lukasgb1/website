@@ -1,0 +1,156 @@
+/*************** Reset *********************/
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+img {
+  width: 100%;
+  height: auto;
+  display: block;
+}
+
+/******************* fonts *****************/
+@font-face {
+  font-family: "roboto_slabregular";
+  src: url("robotoslab-variablefont_wght-webfont.woff2") format("woff2");
+  font-weight: normal;
+  font-style: normal;
+}
+/******************* farver ****************/
+
+.color1 {
+  color: #845ec2;
+}
+
+.color2 {
+  color: #d65db1;
+}
+
+.color3 {
+  color: #ff6f91;
+}
+
+.color4 {
+  color: #ff9671;
+}
+
+.color5 {
+  color: #ffc75f;
+}
+
+.color6 {
+  color: #f9f871;
+}
+
+/******************** indsæt ****************/
+
+h1 {
+  color: #845ec2;
+
+  margin-block: 2rem 1rem;
+}
+p {
+  max-width: 70ch;
+  margin-block: 1rem 2rem;
+}
+
+h2 {
+  color: 2rem 0.8rem;
+}
+
+main {
+  max-width: 1200px;
+  margin-inline: auto;
+  padding: 0 0.5rem;
+}
+
+.galleri {
+  background-color: #f9f871;
+}
+
+.overskrift4 {
+  color: #ff9671;
+}
+
+.computere {
+  background-color: #ff6f91;
+}
+
+.min_computer {
+  background-color: #ff9671;
+}
+
+.min_computer {
+  color: #f9f871;
+}
+.komponenter {
+  background-color: #845ec2;
+}
+
+h1 {
+  font-family: "Gravitas One", serif;
+  font-weight: 400;
+  font-style: normal;
+}
+
+.computere {
+  font-family: "Roboto Slab", serif;
+  font-size: 16px;
+  margin-bottom: 2px;
+}
+
+h2 {
+  font-family: "Roboto Slab", serif;
+  font-optical-sizing: auto;
+  font-weight: 400;
+  font-style: normal;
+}
+
+h1 {
+  margin-top: 6rem;
+}
+h2 {
+  margin-top: 3rem;
+  margin-bottom: 0, 7rem;
+}
+
+.køl {
+  margin-top: 2.5rem;
+  margin-bottom: 1rem;
+}
+
+.oldpc {
+  margin-top: 2rem;
+  margin-bottom: 2rem;
+}
+.dummyi {
+  margin-top: 2rem;
+  margin-bottom: 1rem;
+}
+
+.punkt1 {
+  padding-left: 14px;
+}
+
+.billed6 {
+  object-fit: cover;
+  align-self: auto;
+}
+
+.billed4 {
+  height: auto;
+}
+.pcknap {
+  background-color: #845ec2;
+  color: white;
+  padding: 14px 25px;
+  text-align: center;
+  text-decoration: none;
+  display: inline-block;
+}
+
+.flex_col > div {
+  padding: 1rem 1rem 1.2rem;
+}
